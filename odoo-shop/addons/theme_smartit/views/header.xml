@@ -1,0 +1,52 @@
+<odoo>
+    <template id="madinahdev_layout" name="MadinahDev Layout" inherit_id="website.layout">
+        <xpath expr="//div[@id='wrapwrap']" position="attributes">
+            <attribute name="class" add="smartit-site" separator=" "/>
+        </xpath>
+    </template>
+
+    <template id="madinahdev_favicon" name="MadinahDev Favicon" inherit_id="website.layout" priority="90">
+        <xpath expr="//link[@rel='shortcut icon']" position="replace">
+            <link rel="icon" type="image/svg+xml" href="/theme_smartit/static/src/img/madinahdev-icon.svg"/>
+            <link rel="icon" type="image/png" sizes="32x32" href="/theme_smartit/static/src/img/madinahdev-icon-32.png"/>
+            <link rel="apple-touch-icon" sizes="180x180" href="/theme_smartit/static/src/img/madinahdev-icon-180.png"/>
+        </xpath>
+    </template>
+
+    <template id="madinahdev_header_brand" name="MadinahDev Header Brand" inherit_id="website.option_header_brand_logo" priority="50">
+        <xpath expr="//span[@t-field='website.logo']" position="replace">
+            <img src="/theme_smartit/static/src/img/madinahdev-logo.svg"
+                 alt="MadinahDev"
+                 class="smartit-logo"
+                 width="180"
+                 height="32"
+                 loading="lazy"/>
+        </xpath>
+    </template>
+
+    <template id="madinahdev_header_no_phone" name="MadinahDev Header No Phone" inherit_id="website.header_text_element" priority="50">
+        <xpath expr="//a[starts-with(@href, 'tel:')]" position="replace"/>
+    </template>
+
+    <template id="madinahdev_header_no_search" name="MadinahDev Header No Search" inherit_id="website.header_search_box" priority="90">
+        <xpath expr="//li" position="replace"/>
+    </template>
+
+    <template id="madinahdev_user_dropdown_no_name" name="MadinahDev User Dropdown No Name" inherit_id="portal.user_dropdown" priority="90">
+        <xpath expr="//span[@t-if='_user_name']" position="replace">
+            <i t-if="_user_name and not _icon and not _avatar" class="fa fa-1x fa-fw fa-user"/>
+        </xpath>
+    </template>
+
+    <template id="madinahdev_header_single_page_links" name="MadinahDev Header Single Page Links" inherit_id="website.layout" priority="90">
+        <xpath expr="//t[@t-set='cta_btn_href']" position="replace">
+            <t t-set="cta_btn_href">/#contact</t>
+        </xpath>
+    </template>
+
+    <template id="madinahdev_header_cta_anchor" name="MadinahDev Header CTA Anchor" inherit_id="website.header_call_to_action" priority="90">
+        <xpath expr="//a[hasclass('btn_cta')]" position="attributes">
+            <attribute name="href">/#contact</attribute>
+        </xpath>
+    </template>
+</odoo>

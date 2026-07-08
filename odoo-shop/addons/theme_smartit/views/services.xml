@@ -1,0 +1,83 @@
+<odoo>
+    <template id="madinahdev_services" name="MadinahDev Services">
+        <t t-call="website.layout">
+            <div id="wrap" class="smartit-page smartit-page-services">
+
+                <section class="smartit-page-header">
+                    <div class="smartit-container">
+                        <span class="smartit-badge smartit-badge--light">MadinahDev</span>
+                        <h1>Solutions digitales</h1>
+                        <p>
+                            Développement sur mesure pour transformer votre vision en réalité.
+                            Prestation au <strong>TJM de 400 €/jour</strong> — devis gratuit avant démarrage.
+                        </p>
+                    </div>
+                </section>
+
+                <section class="smartit-container smartit-services-page">
+                    <div class="smartit-service-grid">
+
+                        <div class="smartit-service-card" id="web">
+                            <span class="smartit-service-icon">🌐</span>
+                            <h3>Développement web</h3>
+                            <p>
+                                Sites vitrines, landing pages et applications web performantes.
+                                Design responsive, formulaire de contact et bases solides pour évoluer.
+                            </p>
+                        </div>
+
+                        <div class="smartit-service-card" id="android">
+                            <span class="smartit-service-icon">📱</span>
+                            <h3>Application Android</h3>
+                            <p>
+                                Applications mobiles natives <strong>Android uniquement</strong>.
+                                Interfaces terrain, synchronisation API et apps métier sur mesure.
+                            </p>
+                        </div>
+
+                        <div class="smartit-service-card" id="automation">
+                            <span class="smartit-service-icon">⚡</span>
+                            <h3>Automatisation</h3>
+                            <p>
+                                Workflows avec <strong>n8n</strong> et outils similaires :
+                                connexion de vos apps, alertes, synchronisation de données
+                                et suppression des tâches manuelles.
+                            </p>
+                        </div>
+
+                        <div class="smartit-service-card" id="iot">
+                            <span class="smartit-service-icon">🔧</span>
+                            <h3>IoT &amp; terrain</h3>
+                            <p>
+                                Raspberry Pi, scanners code-barres, PDA Android et capteurs.
+                                Collecte de données, inventaire et solutions connectées sur le terrain.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="smartit-tjm-strip">
+                        <div>
+                            <strong>400 € / jour</strong>
+                            <span>TJM tout compris — vous payez uniquement les jours nécessaires</span>
+                        </div>
+                        <a href="/#contact" class="smartit-btn smartit-btn-primary">
+                            Demander un devis
+                        </a>
+                    </div>
+                </section>
+
+                <section class="smartit-cta-banner">
+                    <div class="smartit-container smartit-cta-banner-inner">
+                        <h2>Un projet en tête ?</h2>
+                        <p>Décrivez votre besoin — réponse sous 24 h avec un devis personnalisé.</p>
+                        <a href="/#contact" class="smartit-btn smartit-btn-secondary">
+                            Contactez-moi
+                        </a>
+                    </div>
+                </section>
+
+            </div>
+        </t>
+    </template>
+</odoo>

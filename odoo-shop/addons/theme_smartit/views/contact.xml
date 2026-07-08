@@ -1,0 +1,87 @@
+<odoo>
+    <template id="madinahdev_contact" name="MadinahDev Contact" inherit_id="website.contactus">
+        <xpath expr="//div[@id='wrap']" position="attributes">
+            <attribute name="class" add="smartit-page smartit-page-contact" separator=" "/>
+        </xpath>
+
+        <xpath expr="//section[hasclass('s_title')]" position="before">
+            <section class="smartit-contact-intro">
+                <div class="smartit-container">
+                    <span class="smartit-badge smartit-badge--light">MadinahDev</span>
+                    <h1>Demandez votre devis</h1>
+                    <p>
+                        Décrivez votre projet — web, Android, automatisation ou IoT.
+                        Devis personnalisé basé sur un <strong>TJM de 400 €/jour</strong>.
+                        Réponse sous 24 heures.
+                    </p>
+                </div>
+            </section>
+        </xpath>
+
+        <xpath expr="//section[hasclass('s_title')]" position="replace"/>
+
+        <xpath expr="//p[hasclass('lead')]" position="replace">
+            <p class="lead smartit-contact-lead">
+                Remplissez le formulaire ci-dessous. Tous les champs marqués
+                d'un astérisque (*) sont obligatoires.
+            </p>
+        </xpath>
+
+        <xpath expr="//form[@id='contactus_form']" position="attributes">
+            <attribute name="data-pre-fill">false</attribute>
+        </xpath>
+
+        <xpath expr="//input[@name='name']" position="attributes">
+            <attribute name="placeholder">Votre nom complet</attribute>
+            <attribute name="value"/>
+            <attribute name="data-fill-with"/>
+        </xpath>
+
+        <xpath expr="//input[@name='phone']" position="attributes">
+            <attribute name="placeholder">Votre numéro (optionnel)</attribute>
+            <attribute name="value"/>
+            <attribute name="data-fill-with"/>
+        </xpath>
+
+        <xpath expr="//input[@name='email_from']" position="attributes">
+            <attribute name="placeholder">votre@email.com</attribute>
+            <attribute name="value"/>
+            <attribute name="data-fill-with"/>
+        </xpath>
+
+        <xpath expr="//input[@name='company']" position="attributes">
+            <attribute name="placeholder">Votre entreprise (optionnel)</attribute>
+            <attribute name="value"/>
+            <attribute name="data-fill-with"/>
+        </xpath>
+
+        <xpath expr="//input[@name='subject']" position="attributes">
+            <attribute name="placeholder">Ex : Site vitrine, boutique en ligne…</attribute>
+            <attribute name="value"/>
+        </xpath>
+
+        <xpath expr="//textarea[@name='description']" position="attributes">
+            <attribute name="placeholder">Décrivez votre projet, vos objectifs et votre délai souhaité…</attribute>
+        </xpath>
+
+        <xpath expr="//div[hasclass('col-lg-4')][hasclass('offset-lg-1')]" position="replace">
+            <div class="col-lg-4 offset-lg-1 mt-4 mt-lg-0 smartit-contact-sidebar">
+                <h5>MadinahDev</h5>
+                <ul class="list-unstyled mb-0 ps-2">
+                    <li>
+                        <i class="fa fa-clock-o fa-fw me-2"/>
+                        <span>Réponse sous 24 h</span>
+                    </li>
+                    <li>
+                        <i class="fa fa-euro fa-fw me-2"/>
+                        <span>TJM 400 € / jour</span>
+                    </li>
+                    <li>
+                        <i class="fa fa-paper-plane fa-fw me-2"/>
+                        <span>Utilisez le formulaire pour nous écrire</span>
+                    </li>
+                </ul>
+            </div>
+        </xpath>
+    </template>
+</odoo>

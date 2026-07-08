@@ -1,0 +1,29 @@
+<odoo>
+    <template id="madinahdev_contact_thanks" name="MadinahDev Contact Thanks">
+        <t t-call="website.layout">
+            <div id="wrap" class="smartit-page smartit-page-thanks">
+                <section class="smartit-thanks">
+                    <div class="smartit-container">
+                        <div class="smartit-thanks-card">
+                            <div class="smartit-thanks-icon" aria-hidden="true">✓</div>
+                            <span class="smartit-badge smartit-badge--light">MadinahDev</span>
+                            <h1>Merci !</h1>
+                            <p>
+                                Votre message a bien été envoyé.
+                                Nous reviendrons vers vous sous <strong>24 heures</strong>.
+                            </p>
+                            <div class="smartit-thanks-actions">
+                                <a href="/" class="smartit-btn smartit-btn-primary">
+                                    Retour à l'accueil
+                                </a>
+                                <a href="/#services" class="smartit-btn smartit-btn-secondary">
+                                    Nos services
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+</odoo>

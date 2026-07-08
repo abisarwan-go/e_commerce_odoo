@@ -1,0 +1,22 @@
+<odoo>
+    <template id="madinahdev_contact_form_crm"
+              name="MadinahDev Contact Form CRM"
+              inherit_id="website.contactus"
+              priority="50">
+        <xpath expr="//form[@id='contactus_form']" position="attributes">
+            <attribute name="data-model_name">crm.lead</attribute>
+        </xpath>
+
+        <xpath expr="//input[@name='name']" position="attributes">
+            <attribute name="name">contact_name</attribute>
+        </xpath>
+
+        <xpath expr="//input[@name='company']" position="attributes">
+            <attribute name="name">partner_name</attribute>
+        </xpath>
+
+        <xpath expr="//input[@name='subject']" position="attributes">
+            <attribute name="name">name</attribute>
+        </xpath>
+    </template>
+</odoo>

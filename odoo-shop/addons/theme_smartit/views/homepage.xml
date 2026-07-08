@@ -1,0 +1,196 @@
+<odoo>
+    <template id="madinahdev_homepage" name="MadinahDev Homepage" inherit_id="website.homepage">
+        <xpath expr="//div[@id='wrap']" position="replace">
+            <div id="wrap" class="smartit-page">
+
+                <section class="smartit-hero">
+                    <div class="smartit-container smartit-hero-grid">
+                        <div class="smartit-hero-content">
+                            <span class="smartit-badge">Solutions digitales — MadinahDev</span>
+
+                            <h1>
+                                Des solutions sur mesure pour transformer votre vision en réalité
+                            </h1>
+
+                            <p>
+                                Développement web, applications Android, automatisation (n8n)
+                                et IoT. Prestation au temps, devis transparent.
+                            </p>
+
+                            <div class="smartit-actions">
+                                <a href="/#services" class="smartit-btn smartit-btn-primary">
+                                    Voir mes services
+                                </a>
+                                <a href="/#contact" class="smartit-btn smartit-btn-secondary">
+                                    Demander un devis
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="smartit-hero-card">
+                            <h3>Tarif journalier</h3>
+                            <h2>Prestation développeur</h2>
+                            <p>
+                                TJM tout compris : analyse, développement et livraison.
+                                Devis gratuit avant démarrage.
+                            </p>
+                            <strong>400 € / jour</strong>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="services" class="smartit-container smartit-services">
+                    <div class="smartit-section-title">
+                        <span>Mes services</span>
+                        <h2>Ce que je développe pour vous</h2>
+                    </div>
+
+                    <div class="smartit-service-grid">
+                        <div class="smartit-service-card">
+                            <span class="smartit-service-icon">🌐</span>
+                            <h3>Développement web</h3>
+                            <p>
+                                Sites vitrines, landing pages et applications web performantes.
+                                Design responsive, formulaire de contact et bases solides pour évoluer.
+                            </p>
+                        </div>
+
+                        <div class="smartit-service-card">
+                            <span class="smartit-service-icon">📱</span>
+                            <h3>Application Android</h3>
+                            <p>
+                                Applications mobiles natives <strong>Android uniquement</strong>.
+                                Interfaces terrain, synchronisation API et apps métier sur mesure.
+                            </p>
+                        </div>
+
+                        <div class="smartit-service-card">
+                            <span class="smartit-service-icon">⚡</span>
+                            <h3>Automatisation</h3>
+                            <p>
+                                Workflows avec <strong>n8n</strong> et outils similaires :
+                                connexion de vos apps, alertes et synchronisation de données.
+                            </p>
+                        </div>
+
+                        <div class="smartit-service-card">
+                            <span class="smartit-service-icon">🔧</span>
+                            <h3>IoT &amp; terrain</h3>
+                            <p>
+                                Raspberry Pi, scanners code-barres, PDA Android et capteurs.
+                                Collecte de données, inventaire et solutions connectées terrain.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="smartit-tjm-strip">
+                        <div>
+                            <strong>400 € / jour</strong>
+                            <span>TJM tout compris — vous payez uniquement les jours necessaires</span>
+                        </div>
+                        <a href="/#contact" class="smartit-btn smartit-btn-primary">
+                            Demander un devis
+                        </a>
+                    </div>
+                </section>
+
+                <section id="contact" class="smartit-contact-section">
+                    <div class="smartit-container smartit-contact-grid">
+                        <div class="smartit-contact-copy">
+                            <span class="smartit-badge smartit-badge--light">Demander un devis</span>
+                            <h2>Un projet en tête ?</h2>
+                            <p>
+                                Décrivez votre besoin : web, Android, automatisation ou IoT.
+                                Réponse sous 24 h avec un devis personnalisé.
+                            </p>
+                            <ul>
+                                <li>TJM : 400 € / jour</li>
+                                <li>Devis gratuit avant démarrage</li>
+                                <li>Projet cadré avant développement</li>
+                            </ul>
+                        </div>
+
+                        <form id="contactus_form"
+                              action="/website/form/"
+                              method="post"
+                              enctype="multipart/form-data"
+                              class="s_website_form smartit-contact-form o_mark_required"
+                              data-mark="*"
+                              data-model_name="crm.lead"
+                              data-success-mode="redirect"
+                              data-success-page="/contactus-thank-you"
+                              data-pre-fill="false">
+                            <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+
+                            <div class="smartit-form-row s_website_form_field s_website_form_required s_website_form_model_required" data-type="char" data-name="Field">
+                                <label for="smartit_contact_name">Nom complet *</label>
+                                <input id="smartit_contact_name"
+                                       class="s_website_form_input"
+                                       type="text"
+                                       name="contact_name"
+                                       required="required"
+                                       placeholder="Votre nom complet"/>
+                            </div>
+
+                            <div class="smartit-form-row s_website_form_field s_website_form_required s_website_form_model_required" data-type="email" data-name="Field">
+                                <label for="smartit_email_from">Email *</label>
+                                <input id="smartit_email_from"
+                                       class="s_website_form_input"
+                                       type="email"
+                                       name="email_from"
+                                       required="required"
+                                       placeholder="votre@email.com"/>
+                            </div>
+
+                            <div class="smartit-form-row smartit-form-row--split">
+                                <div class="s_website_form_field" data-type="tel" data-name="Field">
+                                    <label for="smartit_phone">Téléphone</label>
+                                    <input id="smartit_phone"
+                                           class="s_website_form_input"
+                                           type="tel"
+                                           name="phone"
+                                           placeholder="Votre numéro"/>
+                                </div>
+                                <div class="s_website_form_field" data-type="char" data-name="Field">
+                                    <label for="smartit_partner_name">Entreprise</label>
+                                    <input id="smartit_partner_name"
+                                           class="s_website_form_input"
+                                           type="text"
+                                           name="partner_name"
+                                           placeholder="Votre entreprise"/>
+                                </div>
+                            </div>
+
+                            <div class="smartit-form-row s_website_form_field s_website_form_required s_website_form_model_required" data-type="char" data-name="Field">
+                                <label for="smartit_subject">Sujet *</label>
+                                <input id="smartit_subject"
+                                       class="s_website_form_input"
+                                       type="text"
+                                       name="name"
+                                       required="required"
+                                       placeholder="Ex : site vitrine, application Android, automatisation..."/>
+                            </div>
+
+                            <div class="smartit-form-row s_website_form_field s_website_form_required" data-type="text" data-name="Field">
+                                <label for="smartit_description">Message *</label>
+                                <textarea id="smartit_description"
+                                          class="s_website_form_input"
+                                          name="description"
+                                          required="required"
+                                          rows="6"
+                                          placeholder="Décrivez votre projet, vos objectifs et votre délai souhaité..."></textarea>
+                            </div>
+
+                            <div id="s_website_form_result"></div>
+
+                            <button type="submit" class="s_website_form_send smartit-btn smartit-btn-primary smartit-btn-block">
+                                Envoyer ma demande
+                            </button>
+                        </form>
+                    </div>
+                </section>
+
+            </div>
+        </xpath>
+    </template>
+</odoo>

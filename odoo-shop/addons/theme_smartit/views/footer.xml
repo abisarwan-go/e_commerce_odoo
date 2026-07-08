@@ -1,0 +1,52 @@
+<odoo>
+    <template id="madinahdev_footer" name="MadinahDev Footer" inherit_id="website.layout" priority="99">
+        <xpath expr="//footer[@id='bottom']" position="replace">
+            <footer id="bottom" data-anchor="true" data-name="Footer" class="o_footer">
+                <div id="footer" class="smartit-footer">
+                    <div class="smartit-container smartit-footer-grid">
+                        <div class="smartit-footer-brand">
+                            <h3>MadinahDev</h3>
+                            <p>
+                                Développement web, applications Android, automatisation (n8n)
+                                et IoT. TJM 400 €/jour.
+                            </p>
+                        </div>
+
+                        <div class="smartit-footer-links">
+                            <h4>Navigation</h4>
+                            <ul>
+                                <li><a href="/">Accueil</a></li>
+                                <li><a href="/#services">Services</a></li>
+                                <li><a href="/#contact">Contact</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="smartit-footer-links">
+                            <h4>Services</h4>
+                            <ul>
+                                <li><a href="/#services">Développement web</a></li>
+                                <li><a href="/#services">Application Android</a></li>
+                                <li><a href="/#services">Automatisation</a></li>
+                                <li><a href="/#services">IoT &amp; terrain</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="smartit-footer-contact">
+                            <h4>Devis</h4>
+                            <p>400 € / jour</p>
+                            <a href="/#contact" class="smartit-btn smartit-btn-primary">
+                                Demander un devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="smartit-footer-copy">
+                    <div class="smartit-container">
+                        <span>© MadinahDev — Développement web sur mesure</span>
+                    </div>
+                </div>
+            </footer>
+        </xpath>
+    </template>
+</odoo>

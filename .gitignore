@@ -1,0 +1,41 @@
+# Secrets and local environment
+.env
+*.env
+!.env.example
+
+# Odoo / Docker runtime data
+odoo-shop/.env
+odoo-shop/data/
+**/data/db/
+**/data/odoo/
+
+# Python / Odoo cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and local agent state
+.idea/
+.vscode/
+.cursor/
+.superpowers/
+
+# Dependency folders
+node_modules/
+venv/
+.venv/

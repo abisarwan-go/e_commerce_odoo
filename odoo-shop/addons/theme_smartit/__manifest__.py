@@ -1,0 +1,20 @@
+{
+    "name": "MadinahDev Theme",
+    "version": "1.4.2",
+    "summary": "Thème visuel MadinahDev — styles, pages et assets",
+    "category": "Theme",
+    "depends": ["website"],
+    "data": [
+        "data/ir_asset.xml",
+        "views/header.xml",
+        "views/footer.xml",
+        "views/homepage.xml",
+        "views/services.xml",
+        "views/contact.xml",
+        "views/contact_thanks.xml",
+    ],
+    "installable": True,
+    "application": False,
+    "license": "LGPL-3",
+    "post_init_hook": "post_init_hook",
+}

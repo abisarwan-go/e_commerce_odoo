@@ -1,0 +1,8 @@
+<odoo>
+    <record id="website.menu_contactus" model="website.menu">
+        <field name="name">Contact</field>
+        <field name="page_id" eval="False"/>
+        <field name="url">/#contact</field>
+        <field name="sequence" type="int">30</field>
+    </record>
+</odoo>

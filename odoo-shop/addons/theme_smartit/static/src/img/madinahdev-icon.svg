@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MadinahDev">
+  <defs>
+    <linearGradient id="md-icon-bg" x1="8" y1="7" x2="56" y2="57" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="md-blue" x1="16" y1="15" x2="48" y2="49" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#md-icon-bg)"/>
+  <rect x="5.5" y="5.5" width="53" height="53" rx="13.5" fill="none" stroke="#60a5fa" stroke-opacity=".45" stroke-width="3"/>
+  <path d="M24 23h16M32 23v18M24 41h16" fill="none" stroke="#93c5fd" stroke-width="2.6" stroke-linecap="round" opacity=".68"/>
+  <rect x="14" y="14" width="16" height="16" rx="4.5" fill="url(#md-blue)"/>
+  <rect x="34" y="14" width="16" height="16" rx="4.5" fill="#38bdf8"/>
+  <rect x="14" y="34" width="16" height="16" rx="4.5" fill="#ffffff"/>
+  <rect x="34" y="34" width="16" height="16" rx="4.5" fill="#60a5fa"/>
+</svg>

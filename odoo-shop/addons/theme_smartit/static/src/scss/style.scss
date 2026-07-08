@@ -1,0 +1,769 @@
+.smartit-page {
+    font-family: Inter, Arial, sans-serif;
+    color: #111827;
+    background: #f8fafc;
+}
+
+.smartit-container {
+    width: 92%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.smartit-hero {
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(circle at top right, rgba(37, 99, 235, 0.25), transparent 35%),
+        linear-gradient(135deg, #020617 0%, #0f172a 55%, #1e3a8a 100%);
+    color: white;
+    padding: 140px 0 90px;
+}
+
+.smartit-hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.smartit-badge {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #bfdbfe;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.smartit-hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.02;
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin-bottom: 24px;
+}
+
+.smartit-hero p {
+    font-size: 20px;
+    line-height: 1.7;
+    color: #dbeafe;
+    max-width: 680px;
+    margin-bottom: 34px;
+}
+
+.smartit-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.smartit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 26px;
+    border-radius: 14px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.smartit-btn:hover {
+    transform: translateY(-3px);
+    text-decoration: none;
+}
+
+.smartit-btn-primary {
+    background: #2563eb;
+    color: white;
+}
+
+.smartit-btn-secondary {
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.smartit-hero-card {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(20px);
+    border-radius: 30px;
+    padding: 34px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+}
+
+.smartit-hero-card h3 {
+    color: #bfdbfe;
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.smartit-hero-card h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.smartit-hero-card p {
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+.smartit-hero-card strong {
+    display: block;
+    font-size: 28px;
+    color: white;
+}
+
+.smartit-services {
+    padding: 90px 0;
+}
+
+.smartit-section-title {
+    text-align: center;
+    margin-bottom: 46px;
+}
+
+.smartit-section-title span {
+    color: #2563eb;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.smartit-section-title h2 {
+    font-size: 42px;
+    font-weight: 900;
+    margin-top: 10px;
+}
+
+.smartit-service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.smartit-service-grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.smartit-link {
+    display: inline-block;
+    margin-top: 16px;
+    color: #2563eb;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.smartit-link:hover {
+    text-decoration: underline;
+}
+
+.smartit-service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.smartit-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 26px 70px rgba(15, 23, 42, 0.14);
+}
+
+.smartit-service-card h3 {
+    font-weight: 900;
+    margin-bottom: 14px;
+}
+
+.smartit-service-card p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.smartit-service-icon {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+.smartit-services-page {
+    padding: 70px 0 50px;
+}
+
+.smartit-tjm-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 48px;
+    padding: 32px 36px;
+    background: #f1f5f9;
+    border-radius: 20px;
+    flex-wrap: wrap;
+}
+
+.smartit-tjm-strip strong {
+    display: block;
+    font-size: 28px;
+    font-weight: 900;
+    color: #0f172a;
+}
+
+.smartit-tjm-strip span {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.smartit-process {
+    background: white;
+    padding: 90px 0;
+}
+
+.smartit-process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.smartit-process-grid div {
+    background: #f1f5f9;
+    border-radius: 18px;
+    padding: 24px;
+    font-weight: 800;
+}
+
+/* Page header (services, contact) */
+.smartit-page-header {
+    background: linear-gradient(135deg, #020617 0%, #1e3a8a 100%);
+    color: white;
+    padding: 80px 0 70px;
+    text-align: center;
+}
+
+.smartit-page-header h1 {
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 900;
+    margin: 20px 0 16px;
+}
+
+.smartit-page-header p {
+    font-size: 18px;
+    color: #dbeafe;
+    max-width: 640px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.smartit-badge--light {
+    background: rgba(255, 255, 255, 0.12);
+    color: #bfdbfe;
+}
+
+/* Services detail page */
+.smartit-page-services {
+    background: #f8fafc;
+}
+
+.smartit-service-detail {
+    padding: 60px 0;
+}
+
+.smartit-service-detail--alt {
+    background: white;
+}
+
+.smartit-service-detail-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 0.6fr;
+    gap: 48px;
+    align-items: start;
+}
+
+.smartit-service-number {
+    display: inline-block;
+    color: #2563eb;
+    font-weight: 900;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.smartit-service-detail h2 {
+    font-size: 36px;
+    font-weight: 900;
+    margin-bottom: 16px;
+}
+
+.smartit-service-detail p {
+    color: #64748b;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.smartit-feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.smartit-feature-list li {
+    padding: 10px 0 10px 28px;
+    position: relative;
+    color: #334155;
+    font-weight: 600;
+}
+
+.smartit-feature-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #2563eb;
+    font-weight: 900;
+}
+
+.smartit-pricing-card {
+    background: white;
+    border-radius: 24px;
+    padding: 36px;
+    box-shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+    text-align: center;
+    border: 1px solid #e2e8f0;
+}
+
+.smartit-service-detail--alt .smartit-pricing-card {
+    background: #f8fafc;
+}
+
+.smartit-pricing-label {
+    display: block;
+    color: #64748b;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.smartit-pricing-card strong {
+    display: block;
+    font-size: 48px;
+    font-weight: 900;
+    color: #111827;
+    line-height: 1;
+}
+
+.smartit-pricing-unit {
+    display: block;
+    color: #64748b;
+    font-weight: 700;
+    margin: 8px 0 24px;
+}
+
+.smartit-btn-block {
+    width: 100%;
+}
+
+/* CTA banner */
+.smartit-cta-banner {
+    background: linear-gradient(135deg, #020617 0%, #1e3a8a 100%);
+    padding: 70px 0;
+    margin-top: 20px;
+}
+
+.smartit-cta-banner-inner {
+    text-align: center;
+    color: white;
+}
+
+.smartit-cta-banner h2 {
+    font-size: 36px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.smartit-cta-banner p {
+    color: #dbeafe;
+    font-size: 18px;
+    margin-bottom: 28px;
+}
+
+.smartit-contact-section {
+    background: linear-gradient(135deg, #020617 0%, #1e3a8a 100%);
+    color: white;
+    padding: 82px 0;
+    margin-top: 20px;
+}
+
+.smartit-contact-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 48px;
+    align-items: start;
+}
+
+.smartit-contact-copy h2 {
+    font-size: 42px;
+    font-weight: 900;
+    margin: 20px 0 18px;
+}
+
+.smartit-contact-copy p {
+    color: #dbeafe;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 26px;
+}
+
+.smartit-contact-copy ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.smartit-contact-copy li {
+    position: relative;
+    padding: 10px 0 10px 28px;
+    color: #e2e8f0;
+    font-weight: 700;
+}
+
+.smartit-contact-copy li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #60a5fa;
+    font-weight: 900;
+}
+
+.smartit-contact-form {
+    background: white;
+    color: #0f172a;
+    border-radius: 24px;
+    padding: 34px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+}
+
+.smartit-form-row {
+    margin-bottom: 18px;
+}
+
+.smartit-form-row--split {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.smartit-form-row label {
+    display: block;
+    font-size: 14px;
+    font-weight: 900;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.smartit-form-row input,
+.smartit-form-row textarea {
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 13px 14px;
+    color: #0f172a;
+    background: #f8fafc;
+    font: inherit;
+}
+
+.smartit-form-row input:focus,
+.smartit-form-row textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.smartit-form-row textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* Contact page */
+.smartit-contact-intro {
+    background: linear-gradient(135deg, #020617 0%, #1e3a8a 100%);
+    color: white;
+    padding: 70px 0 50px;
+    text-align: center;
+}
+
+.smartit-contact-intro h1 {
+    font-size: clamp(36px, 5vw, 52px);
+    font-weight: 900;
+    margin: 20px 0 16px;
+}
+
+.smartit-contact-intro p {
+    font-size: 18px;
+    color: #dbeafe;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.smartit-page-contact .s_title {
+    display: none;
+}
+
+/* Page remerciement contact */
+.smartit-page-thanks {
+    background: #f8fafc;
+}
+
+.smartit-thanks {
+    min-height: calc(100vh - 200px);
+    display: flex;
+    align-items: center;
+    padding: 140px 0 90px;
+    background:
+        radial-gradient(circle at top right, rgba(37, 99, 235, 0.2), transparent 40%),
+        linear-gradient(135deg, #020617 0%, #0f172a 55%, #1e3a8a 100%);
+}
+
+.smartit-thanks-card {
+    max-width: 560px;
+    margin: 0 auto;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(20px);
+    border-radius: 30px;
+    padding: 48px 40px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+    color: white;
+}
+
+.smartit-thanks-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    font-size: 36px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 12px 30px rgba(34, 197, 94, 0.35);
+}
+
+.smartit-thanks-card h1 {
+    font-size: clamp(36px, 5vw, 52px);
+    font-weight: 900;
+    margin: 16px 0;
+    letter-spacing: -1px;
+}
+
+.smartit-thanks-card p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #dbeafe;
+    margin-bottom: 32px;
+}
+
+.smartit-thanks-card strong {
+    color: white;
+}
+
+.smartit-thanks-actions {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Header — style MadinahDev (toutes les pages) */
+#wrapwrap header#top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: transparent;
+}
+
+#wrapwrap header#top .navbar {
+    background: rgba(2, 6, 23, 0.85) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: none !important;
+    padding: 12px 0;
+}
+
+#wrapwrap header#top .navbar-light .nav-link,
+#wrapwrap header#top .navbar-brand,
+#wrapwrap header#top .navbar-text {
+    color: #e2e8f0 !important;
+    font-weight: 600;
+}
+
+#wrapwrap header#top .navbar-light .nav-link:hover,
+#wrapwrap header#top .navbar-light .nav-link.active {
+    color: #ffffff !important;
+}
+
+#wrapwrap header#top a[href^="tel:"] {
+    display: none !important;
+}
+
+.smartit-logo {
+    height: 32px;
+    width: auto;
+    display: block;
+}
+
+.smartit-brand {
+    padding: 0;
+}
+
+.smartit-contact-lead {
+    color: #64748b;
+    margin-bottom: 28px;
+}
+
+.smartit-contact-sidebar {
+    background: #f1f5f9;
+    border-radius: 20px;
+    padding: 28px;
+}
+
+.smartit-contact-sidebar h5 {
+    font-weight: 900;
+    margin-bottom: 18px;
+    color: #0f172a;
+}
+
+.smartit-contact-sidebar li {
+    margin-bottom: 12px;
+    color: #334155;
+    font-weight: 600;
+}
+
+.smartit-contact-sidebar a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.smartit-contact-sidebar a:hover {
+    text-decoration: underline;
+}
+
+.smartit-page-contact .s_website_form_input::placeholder {
+    color: #94a3b8;
+}
+
+#wrapwrap header#top .btn-outline-secondary {
+    color: #e2e8f0;
+    border-color: rgba(255, 255, 255, 0.25);
+}
+/* Footer MadinahDev */
+.smartit-footer {
+    background: linear-gradient(135deg, #020617 0%, #0f172a 100%);
+    color: #e2e8f0;
+    padding: 70px 0 40px;
+}
+
+.smartit-footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 40px;
+}
+
+.smartit-footer-brand h3 {
+    font-size: 28px;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 14px;
+}
+
+.smartit-footer-brand p {
+    color: #94a3b8;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.smartit-footer-links h4,
+.smartit-footer-contact h4 {
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #60a5fa;
+    margin-bottom: 18px;
+}
+
+.smartit-footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.smartit-footer-links li {
+    margin-bottom: 10px;
+}
+
+.smartit-footer-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.smartit-footer-links a:hover {
+    color: white;
+}
+
+.smartit-footer-contact p {
+    font-size: 24px;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 16px;
+}
+
+.smartit-footer-copy {
+    background: #020617;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 18px 0;
+    color: #64748b;
+    font-size: 14px;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .smartit-hero-grid,
+    .smartit-service-grid,
+    .smartit-service-grid--3,
+    .smartit-process-grid,
+    .smartit-service-detail-grid,
+    .smartit-contact-grid,
+    .smartit-tjm-strip {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .smartit-form-row--split {
+        grid-template-columns: 1fr;
+        text-align: left;
+    }
+
+    .smartit-hero {
+        min-height: auto;
+    }
+
+    .smartit-footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
